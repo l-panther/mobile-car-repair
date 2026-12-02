@@ -33,3 +33,41 @@ const artColors = {
     </div>
   </div>
 </section>
+
+
+<style>
+/* ---------- service cards ---------- */
+.service-card{
+  position:relative; border-radius:12px; overflow:hidden; background:var(--card);
+  box-shadow:var(--shadow); height:100%;
+  border: 1px solid #393939;
+  width: 100%;
+  margin: auto;
+}
+.service-card .art { width: 100% }
+.service-card .ic{
+  width:64px; height:64px; border-radius:50%; background:var(--card-2); border:2px solid var(--red);
+  display:flex; align-items:center; justify-content:center; color:var(--red);
+  margin:-34px auto 0; position:relative; z-index:2;
+}
+.service-card .body{ padding:18px 22px 26px; text-align:center; }
+.service-card h3{ font-size:1.3rem; color:var(--text); margin:10px 0 14px; }
+.service-card .rule{ width:70px; height:2px; background:linear-gradient(90deg, transparent, var(--red), transparent); margin:0 auto 14px; }
+.service-card p{ font-size:.92rem; margin:0; }
+
+@media (max-width: 768px) {
+  /* ---------- service cards ---------- */
+  .service-card{
+    width: 60%;
+    margin: auto;
+  }
+}
+
+@media (max-width: 600px) {
+  /* ---------- service cards ---------- */
+  .service-card{
+    width: 100%;
+    margin: auto;
+  }
+}
+</style>
